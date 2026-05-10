@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué significa 'Cogito, ergo sum'?",
+    "respuesta": "Pienso, luego existo.",
+    "tipo": "Definición",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Qué es el dualismo cartesiano?",
+    "respuesta": "Divide la realidad en dos sustancias independientes: la res cogitans (el pensamiento o alma) y la res extensa (la materia o cuerpo).",
+    "tipo": "Definición",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué es la duda metódica de René Descartes?",
+    "respuesta": "Un proceso de cuestionamiento donde se descarta cualquier información que presente la más mínima sospecha de incertidumbre, incluyendo los sentidos y la distinción entre el sueño y la vigilia.",
+    "tipo": "Proceso",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Cuál es la primera certeza fundamental de Descartes?",
+    "respuesta": "Pienso, luego existo.",
+    "tipo": "Fórmula o dato",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué es la evidencia según Descartes?",
+    "respuesta": "No aceptar nada como verdadero si no es claro y distinto.",
+    "tipo": "Definición",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué es el análisis según Descartes?",
+    "respuesta": "Dividir cada problema en tantas partes como sea posible.",
+    "tipo": "Proceso",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué es la síntesis según Descartes?",
+    "respuesta": "Ordenar los pensamientos de lo más simple a lo más complejo.",
+    "tipo": "Proceso",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Qué es la enumeración según Descartes?",
+    "respuesta": "Revisar todo el proceso para asegurar que no se ha omitido nada.",
+    "tipo": "Proceso",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Cómo Descartes transformó la visión del mundo?",
+    "respuesta": "Desplazando el foco del conocimiento desde Dios hacia el sujeto pensante.",
+    "tipo": "Relación",
+    "dificultad": "Intermedio"
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Cómo influyó Descartes en el desarrollo del método científico?",
+    "respuesta": "Sentó las bases de la ciencia moderna.",
+    "tipo": "Aplicación",
+    "dificultad": "Intermedio"
+  }
+]
